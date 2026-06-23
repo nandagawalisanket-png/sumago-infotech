@@ -37,4 +37,6 @@ class car(vehical):
             print("car name",self.name)
 c=car()
 c.display()
-c.show()            
+c.show()   
+
+
